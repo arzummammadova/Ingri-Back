@@ -9,6 +9,7 @@ import { sendMail } from "../utils/sendMail.js";
 import { accountExistsEmail, frontendUrl, passwordChangedEmail, resetEmail, verifyEmail as verifyTemplate, welcomeEmail } from "../utils/emailTemplates.js";
 import { publicUser } from "../utils/publicUser.js";
 import { touchStreak } from "../utils/activity.js";
+import { promoteIfFirstUser } from "../utils/rbac.js";
 import { DEFAULT_TASKS } from "../utils/activity.js";
 import {
   accessCookieOptions,
@@ -110,6 +111,7 @@ export async function register(req, res, next) {
         verifyTokenExpires: new Date(Date.now() + VERIFY_MS),
       });
       await Progress.create({ user: user._id, tasks: DEFAULT_TASKS });
+      await promoteIfFirstUser(user);
       sendVerifyMail(user, raw);
     } else if (!existing.isVerified) {
       const raw = randomToken(32);

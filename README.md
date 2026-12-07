@@ -24,3 +24,25 @@ at the chosen hour (user's timezone, default Asia/Baku), only if they have not s
   (source, item) — see `awardOnce()` in `src/utils/points.js`; the daily/streak bonus is paid only together with a
   real completion.
 - New real-audio podcasts in `src/seed/audioPodcasts.js` are upserted by slug on every start.
+
+## Admin, roles (RBAC) and plans
+
+- **First user = admin.** The very first account created on an empty database (email/password or Google) becomes
+  `admin` automatically. The claim is race-safe (oldest user only + a unique `systemflags` marker), so two sign-ups
+  at the same moment can't both become admin. Everybody after that is a normal `user`.
+- **Existing database?** Promote someone once: `npm run make-admin -- you@example.com` (email or username), or
+  `npm run make-admin` to promote the oldest user when there is no admin yet. Uses `MONGO_URI` from `.env`.
+- **Roles** live in the `roles` collection. System roles `admin` (always every permission), `moderator` and `user`
+  are created on start; admins can add custom roles. Permissions: `admin.access`, `stats.read`, `users.read`,
+  `users.update`, `users.permissions`, `roles.manage`, `plans.manage`, `content.manage` (`src/config/permissions.js`).
+  Each user can also get single permissions granted/revoked on top of the role. Effective permissions =
+  role + granted − revoked. Guard routes with `requirePermission("users.read")` (`src/middleware/requirePermission.js`);
+  `isAdmin` is now `requirePermission("admin.access")`. You can't remove the last admin or grant a permission you don't have.
+- **Plans** (`plans` collection: name, slug, price, currency, billingPeriod, features, active, sortOrder, isDefault).
+  A default `free` plan is created on start and every user without a (valid) plan is on it. Admins assign a plan
+  with an optional expiry; after it expires the user is back on the default plan. `npm run seed` also adds an
+  inactive example `pro` plan.
+- `GET /api/auth/me` returns `role`, `permissions` (effective) and `plan` (current plan incl. `expiresAt`).
+- Admin API (`/api/admin/*`): `users` (list with `page, limit, q, role, plan, sort, order`), `users/:id`,
+  `PATCH users/:id/role | permissions | plan`, `roles` CRUD, `plans` CRUD, `permissions`, `stats`.
+  Public: `GET /api/plans` (active plans). Full contract in Swagger (`/api/docs`).

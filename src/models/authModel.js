@@ -42,7 +42,17 @@ const userSchema = new mongoose.Schema(
     avatarPreset: { type: String, default: "aysel" },
     avatarUrl: { type: String, default: "" },
     gender: { type: String, enum: ["female", "male", ""], default: "" },
-    role: { type: String, enum: ["user", "admin"], default: "user" },
+    /** RBAC role slug (see roles collection: admin, moderator, user, or a custom role). */
+    role: { type: String, default: "user", lowercase: true, trim: true, index: true },
+    /** Per-user overrides on top of the role's permissions. */
+    permissions: {
+      grant: { type: [String], default: [] },
+      revoke: { type: [String], default: [] },
+    },
+    /** Subscription plan (ref Plan). Empty or expired = the default (free) plan. Not the same as `plans` (study plans). */
+    plan: { type: mongoose.Schema.Types.ObjectId, ref: "Plan", default: null, index: true },
+    planExpiresAt: { type: Date, default: null },
+    planAssignedAt: { type: Date, default: null },
     isVerified: { type: Boolean, default: false },
     verifyTokenHash: { type: String, select: false },
     verifyTokenExpires: { type: Date, select: false },

@@ -25,6 +25,7 @@ import progressRouter from "./src/routers/progressRouter.js";
 import leaderboardRouter from "./src/routers/leaderboardRouter.js";
 import profileRouter from "./src/routers/profileRouter.js";
 import adminRouter from "./src/routers/adminRouter.js";
+import planRouter from "./src/routers/planRouter.js";
 import noteRouter from "./src/routers/noteRouter.js";
 import flashcardRouter from "./src/routers/flashcardRouter.js";
 import chatRouter from "./src/routers/chatRouter.js";
@@ -97,6 +98,7 @@ app.use("/api/progress", progressRouter);
 app.use("/api/leaderboard", leaderboardRouter);
 app.use("/api/profile", profileRouter);
 app.use("/api/admin", adminRouter);
+app.use("/api/plans", planRouter);
 app.use("/api/notes", noteRouter);
 app.use("/api/flashcards", flashcardRouter);
 app.use("/api/chat", chatRouter);
@@ -111,6 +113,13 @@ if (!process.env.JWT_SECRET) {
 
 connectDB()
   .then(async () => {
+    try {
+      // System roles (admin/moderator/user) + the default free plan; admin edits are never overwritten.
+      const { ensureRbacDefaults } = await import("./src/utils/rbac.js");
+      await ensureRbacDefaults();
+    } catch (error) {
+      console.warn("[rbac] defaults skipped:", error.message);
+    }
     if (process.env.USING_MEMORY_DB === "1") {
       const { seed } = await import("./src/seed/seed.js");
       await seed();

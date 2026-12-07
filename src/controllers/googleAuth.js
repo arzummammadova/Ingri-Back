@@ -6,6 +6,7 @@ import { sendMail } from "../utils/sendMail.js";
 import { frontendUrl, welcomeEmail } from "../utils/emailTemplates.js";
 import { uniqueUsername } from "../utils/username.js";
 import { completeLogin } from "./authController.js";
+import { promoteIfFirstUser } from "../utils/rbac.js";
 
 const STATE_COOKIE = "g_state";
 const LOCALES = ["az", "en", "ru"];
@@ -99,6 +100,7 @@ export async function googleCallback(req, res) {
         isVerified: true,
       });
       await Progress.create({ user: user._id, tasks: DEFAULT_TASKS });
+      await promoteIfFirstUser(user);
       created = true;
     } else {
       if (!user.googleId) user.googleId = profile.sub;

@@ -1,4 +1,5 @@
 import { liveStreak } from "./activity.js";
+import { currentPlan, effectivePermissions } from "./rbac.js";
 
 export function publicUser(user) {
   return {
@@ -20,7 +21,9 @@ export function publicUser(user) {
     avatarPreset: user.avatarPreset || "",
     avatarUrl: user.avatarUrl || "",
     gender: user.gender || "",
-    role: user.role,
+    role: user.role || "user",
+    permissions: effectivePermissions(user),
+    plan: currentPlan(user),
     isVerified: user.isVerified,
     xp: user.xp || 0,
     streak: liveStreak(user),

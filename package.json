@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "start": "nodemon app.js",
-    "seed": "node src/seed/seedAll.js"
+    "seed": "node src/seed/seedAll.js",
+    "make-admin": "node src/seed/promoteAdmin.js"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",

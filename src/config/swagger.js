@@ -1,4 +1,5 @@
 import swaggerJsdoc from "swagger-jsdoc";
+import { PERMISSIONS } from "./permissions.js";
 
 const spec = swaggerJsdoc({
   definition: {
@@ -17,6 +18,7 @@ const spec = swaggerJsdoc({
       { name: "Progress" },
       { name: "Leaderboard" },
       { name: "Admin" },
+      { name: "Plans" },
       { name: "Notes" },
       { name: "Chat" },
     ],
@@ -26,6 +28,31 @@ const spec = swaggerJsdoc({
         csrfHeader: { type: "apiKey", in: "header", name: "X-CSRF-Token" },
       },
       schemas: {
+        Permission: { type: "string", enum: PERMISSIONS },
+        RoleInput: {
+          type: "object",
+          properties: {
+            slug: { type: "string", example: "editor" },
+            name: { type: "string" },
+            description: { type: "string" },
+            permissions: { type: "array", items: { $ref: "#/components/schemas/Permission" } },
+          },
+        },
+        PlanInput: {
+          type: "object",
+          properties: {
+            name: { type: "string" },
+            slug: { type: "string", example: "pro" },
+            description: { type: "string" },
+            price: { type: "number", example: 9.9 },
+            currency: { type: "string", example: "AZN" },
+            billingPeriod: { type: "string", enum: ["free", "month", "year", "lifetime"] },
+            features: { type: "array", items: { type: "string" } },
+            active: { type: "boolean" },
+            sortOrder: { type: "integer" },
+            isDefault: { type: "boolean" },
+          },
+        },
         NoteInput: {
           type: "object",
           properties: {
@@ -71,7 +98,7 @@ const spec = swaggerJsdoc({
       },
       "/auth/refresh": { post: { tags: ["Auth"], summary: "Rotate the refresh token and issue a new access token", responses: { 200: { description: "Rotated" }, 401: { description: "Missing or reused refresh token" } } } },
       "/auth/logout": { post: { tags: ["Auth"], summary: "Revoke the refresh token and clear cookies", responses: { 200: { description: "Logged out" } } } },
-      "/auth/me": { get: { tags: ["Auth"], summary: "Current user", security: [{ cookieAuth: [] }], responses: { 200: { description: "Profile" }, 401: { description: "Unauthenticated" } } } },
+      "/auth/me": { get: { tags: ["Auth"], summary: "Current user (includes role, effective permissions and current plan)", security: [{ cookieAuth: [] }], responses: { 200: { description: "Profile" }, 401: { description: "Unauthenticated" } } } },
       "/auth/verify-email": { post: { tags: ["Auth"], summary: "Verify email with the single-use token", responses: { 200: { description: "Verified" }, 400: { description: "Invalid or expired token" } } } },
       "/auth/resend-verification": { post: { tags: ["Auth"], summary: "Resend verification without revealing whether the email exists", responses: { 200: { description: "Generic response" } } } },
       "/auth/forgot-password": { post: { tags: ["Auth"], summary: "Email a hashed, expiring reset link", responses: { 200: { description: "Generic response" } } } },
@@ -157,7 +184,73 @@ const spec = swaggerJsdoc({
         delete: { tags: ["Notes"], summary: "Delete a note", security: [{ cookieAuth: [], csrfHeader: [] }], parameters: [{ name: "id", in: "path", required: true, schema: { type: "string" } }], responses: { 200: { description: "Deleted" }, 404: { description: "Not found" } } },
       },
       "/notes/{id}/pin": { patch: { tags: ["Notes"], summary: "Toggle pinned", security: [{ cookieAuth: [], csrfHeader: [] }], parameters: [{ name: "id", in: "path", required: true, schema: { type: "string" } }], responses: { 200: { description: "Toggled" } } } },
-      "/admin/stats": { get: { tags: ["Admin"], summary: "Counts for admins", security: [{ cookieAuth: [] }], responses: { 200: { description: "Stats" }, 403: { description: "Forbidden" } } } },
+      "/admin/stats": { get: { tags: ["Admin"], summary: "Counts for admins (stats.read)", security: [{ cookieAuth: [] }], responses: { 200: { description: "Stats" }, 403: { description: "Forbidden" } } } },
+      "/admin/permissions": { get: { tags: ["Admin"], summary: "Permission catalogue and roles (admin.access)", security: [{ cookieAuth: [] }], responses: { 200: { description: "{ permissions, roles }" } } } },
+      "/admin/users": {
+        get: {
+          tags: ["Admin"],
+          summary: "List all users (users.read)",
+          security: [{ cookieAuth: [] }],
+          parameters: [
+            { in: "query", name: "page", schema: { type: "integer", default: 1 } },
+            { in: "query", name: "limit", schema: { type: "integer", default: 20, maximum: 100 } },
+            { in: "query", name: "q", schema: { type: "string" }, description: "Search name, username, email" },
+            { in: "query", name: "role", schema: { type: "string" } },
+            { in: "query", name: "plan", schema: { type: "string" }, description: "Plan slug or id (default plan matches users without a valid plan)" },
+            { in: "query", name: "sort", schema: { type: "string", enum: ["created", "name", "email", "xp", "lastActive"] } },
+            { in: "query", name: "order", schema: { type: "string", enum: ["asc", "desc"] } },
+          ],
+          responses: { 200: { description: "{ items: AdminUser[], total, page, limit, pages }" }, 403: { description: "Forbidden" } },
+        },
+      },
+      "/admin/users/{id}": { get: { tags: ["Admin"], summary: "One user (users.read)", security: [{ cookieAuth: [] }], parameters: [{ in: "path", name: "id", required: true, schema: { type: "string" } }], responses: { 200: { description: "{ user: AdminUser }" }, 404: { description: "Not found" } } } },
+      "/admin/users/{id}/role": {
+        patch: {
+          tags: ["Admin"],
+          summary: "Change a user's role (users.update). 409 LAST_ADMIN, 403 CANNOT_GRANT",
+          security: [{ cookieAuth: [], csrfHeader: [] }],
+          parameters: [{ in: "path", name: "id", required: true, schema: { type: "string" } }],
+          requestBody: { required: true, content: { "application/json": { schema: { type: "object", required: ["role"], properties: { role: { type: "string", example: "moderator" } } } } } },
+          responses: { 200: { description: "{ user }" } },
+        },
+      },
+      "/admin/users/{id}/permissions": {
+        patch: {
+          tags: ["Admin"],
+          summary: "Grant / revoke single permissions on top of the role (users.permissions)",
+          security: [{ cookieAuth: [], csrfHeader: [] }],
+          parameters: [{ in: "path", name: "id", required: true, schema: { type: "string" } }],
+          requestBody: { required: true, content: { "application/json": { schema: { type: "object", properties: { grant: { type: "array", items: { $ref: "#/components/schemas/Permission" } }, revoke: { type: "array", items: { $ref: "#/components/schemas/Permission" } } } } } } },
+          responses: { 200: { description: "{ user }" } },
+        },
+      },
+      "/admin/users/{id}/plan": {
+        patch: {
+          tags: ["Admin"],
+          summary: "Assign a plan (users.update). plan = id or slug, null = default plan",
+          security: [{ cookieAuth: [], csrfHeader: [] }],
+          parameters: [{ in: "path", name: "id", required: true, schema: { type: "string" } }],
+          requestBody: { required: true, content: { "application/json": { schema: { type: "object", required: ["plan"], properties: { plan: { type: "string", nullable: true, example: "pro" }, expiresAt: { type: "string", format: "date-time", nullable: true } } } } } },
+          responses: { 200: { description: "{ user }" } },
+        },
+      },
+      "/admin/roles": {
+        get: { tags: ["Admin"], summary: "Roles with user counts (roles.manage)", security: [{ cookieAuth: [] }], responses: { 200: { description: "{ items: Role[], permissions }" } } },
+        post: { tags: ["Admin"], summary: "Create a custom role (roles.manage)", security: [{ cookieAuth: [], csrfHeader: [] }], requestBody: { required: true, content: { "application/json": { schema: { $ref: "#/components/schemas/RoleInput" } } } }, responses: { 201: { description: "{ role }" }, 409: { description: "SLUG_TAKEN" } } },
+      },
+      "/admin/roles/{id}": {
+        patch: { tags: ["Admin"], summary: "Edit a role (admin role permissions are locked)", security: [{ cookieAuth: [], csrfHeader: [] }], parameters: [{ in: "path", name: "id", required: true, schema: { type: "string" } }], requestBody: { required: true, content: { "application/json": { schema: { $ref: "#/components/schemas/RoleInput" } } } }, responses: { 200: { description: "{ role }" } } },
+        delete: { tags: ["Admin"], summary: "Delete a custom role not in use", security: [{ cookieAuth: [], csrfHeader: [] }], parameters: [{ in: "path", name: "id", required: true, schema: { type: "string" } }], responses: { 200: { description: "OK" }, 409: { description: "SYSTEM_ROLE / ROLE_IN_USE" } } },
+      },
+      "/admin/plans": {
+        get: { tags: ["Admin"], summary: "All plans incl. inactive, with user counts (plans.manage)", security: [{ cookieAuth: [] }], responses: { 200: { description: "{ items: Plan[] }" } } },
+        post: { tags: ["Admin"], summary: "Create a plan (plans.manage)", security: [{ cookieAuth: [], csrfHeader: [] }], requestBody: { required: true, content: { "application/json": { schema: { $ref: "#/components/schemas/PlanInput" } } } }, responses: { 201: { description: "{ plan }" }, 409: { description: "SLUG_TAKEN" } } },
+      },
+      "/admin/plans/{id}": {
+        patch: { tags: ["Admin"], summary: "Edit a plan (plans.manage)", security: [{ cookieAuth: [], csrfHeader: [] }], parameters: [{ in: "path", name: "id", required: true, schema: { type: "string" } }], requestBody: { required: true, content: { "application/json": { schema: { $ref: "#/components/schemas/PlanInput" } } } }, responses: { 200: { description: "{ plan }" }, 409: { description: "DEFAULT_PLAN_REQUIRED" } } },
+        delete: { tags: ["Admin"], summary: "Delete a plan nobody is on (plans.manage)", security: [{ cookieAuth: [], csrfHeader: [] }], parameters: [{ in: "path", name: "id", required: true, schema: { type: "string" } }], responses: { 200: { description: "OK" }, 409: { description: "PLAN_IN_USE / DEFAULT_PLAN_REQUIRED" } } },
+      },
+      "/plans": { get: { tags: ["Plans"], summary: "Active plans (public)", responses: { 200: { description: "{ items: Plan[] }" } } } },
     },
   },
   apis: ["./src/routers/*.js"],
