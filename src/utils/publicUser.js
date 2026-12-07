@@ -1,6 +1,22 @@
 import { liveStreak } from "./activity.js";
+import { PERMISSIONS, sortPermissions } from "./permissions.js";
+
+function sessionAccess(user) {
+  const access = user?.$locals?.access;
+  const role = user?.role || "user";
+  return {
+    role,
+    roleName: access?.roleName || (role === "admin" ? "Admin" : role === "user" ? "User" : role),
+    permissions: access?.permissions || (role === "admin" ? [...PERMISSIONS] : []),
+    extraPermissions: access?.extraPermissions || sortPermissions(user?.extraPermissions || []),
+    plan: access?.plan ?? null,
+    planExpiresAt: access?.planExpiresAt ?? null,
+    planExpired: Boolean(access?.planExpired),
+  };
+}
 
 export function publicUser(user) {
+  const access = sessionAccess(user);
   return {
     id: String(user._id),
     name: user.username || user.name,
@@ -20,7 +36,13 @@ export function publicUser(user) {
     avatarPreset: user.avatarPreset || "",
     avatarUrl: user.avatarUrl || "",
     gender: user.gender || "",
-    role: user.role,
+    role: access.role,
+    roleName: access.roleName,
+    permissions: access.permissions,
+    extraPermissions: access.extraPermissions,
+    plan: access.plan,
+    planExpiresAt: access.planExpiresAt,
+    planExpired: access.planExpired,
     isVerified: user.isVerified,
     xp: user.xp || 0,
     streak: liveStreak(user),

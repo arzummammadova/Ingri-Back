@@ -1,17 +1,24 @@
 import jwt from "jsonwebtoken";
 import User from "../models/authModel.js";
+import { attachAccess } from "../utils/access.js";
 
 export async function requireAuth(req, res, next) {
+  let user;
   try {
     const token = req.cookies?.accessToken;
     if (!token) return res.status(401).json({ code: "UNAUTHENTICATED" });
     const payload = jwt.verify(token, process.env.JWT_SECRET);
-    const user = await User.findById(payload.sub);
+    user = await User.findById(payload.sub);
     if (!user) return res.status(401).json({ code: "UNAUTHENTICATED" });
-    req.user = user;
-    next();
   } catch {
     return res.status(401).json({ code: "UNAUTHENTICATED" });
+  }
+  try {
+    await attachAccess(user);
+    req.user = user;
+    next();
+  } catch (error) {
+    next(error);
   }
 }
 

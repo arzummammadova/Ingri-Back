@@ -6,6 +6,7 @@ import { sendMail } from "../utils/sendMail.js";
 import { frontendUrl, welcomeEmail } from "../utils/emailTemplates.js";
 import { uniqueUsername } from "../utils/username.js";
 import { completeLogin } from "./authController.js";
+import { createRegisteredUser } from "../utils/access.js";
 
 const STATE_COOKIE = "g_state";
 const LOCALES = ["az", "en", "ru"];
@@ -82,7 +83,7 @@ export async function googleCallback(req, res) {
     let user = await User.findOne({ email });
     let created = false;
     if (!user) {
-      user = await User.create({
+      user = await createRegisteredUser({
         name: (profile.name || email.split("@")[0]).slice(0, 80),
         username: await uniqueUsername(User, email.split("@")[0]),
         email,
