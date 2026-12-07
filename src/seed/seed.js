@@ -22,6 +22,8 @@ import Video from "../models/videoModel.js";
 import Movie from "../models/movieModel.js";
 import Book from "../models/bookModel.js";
 import { DEFAULT_TASKS } from "../utils/activity.js";
+import Plan from "../models/planModel.js";
+import { ensureAccessControl } from "./accessControl.js";
 
 dotenv.config();
 
@@ -32,6 +34,8 @@ function dayKey(offset) {
 }
 
 export async function seed() {
+  await ensureAccessControl();
+  const freePlan = await Plan.findOne({ slug: "free" }).select("_id");
   const password = await bcrypt.hash("Learn!English1", 12);
   const adminPassword = await bcrypt.hash("Admin!English1", 12);
   const peerPassword = await bcrypt.hash("Peer!English1", 12);
@@ -84,6 +88,7 @@ export async function seed() {
     avatarType: "preset",
     avatarPreset: "aysel",
     role: "user",
+    plan: freePlan?._id || null,
     isVerified: true,
     xp: 1240,
     streak: 7,
@@ -133,6 +138,7 @@ export async function seed() {
     avatarType: "preset",
     avatarPreset: "kamran",
     role: "admin",
+    plan: freePlan?._id || null,
     isVerified: true,
     xp: 300,
     streak: 2,
@@ -155,6 +161,7 @@ export async function seed() {
       avatarType: "preset",
       avatarPreset: person.preset,
       role: "user",
+      plan: freePlan?._id || null,
       isVerified: true,
       xp: person.xp,
       streak: person.streak,

@@ -13,6 +13,27 @@ at the chosen hour (user's timezone, default Asia/Baku), only if they have not s
      header `x-cron-secret: <CRON_SECRET>`. The call wakes the server and sends whatever is due.
 - Every email has a one-click unsubscribe link (`/api/reminders/unsubscribe`).
 
+## Roles, permissions, and plans
+
+Built-in role slugs are `admin` and `user`. The admin role always has every permission. A user's effective permissions are their role's permissions plus any extra grants on that account.
+
+The first account created through email registration or Google sign-in becomes admin. Later accounts are users. Accounts already in the database keep their current `role` value.
+
+If a database has users and none of them is an admin:
+
+```
+npm run promote-admin -- you@example.com
+npm run promote-admin
+```
+
+The second form promotes the oldest account, and only when no admin exists.
+
+Permission names: `users.read`, `users.update`, `plans.manage`, `content.manage`, `roles.manage`, `stats.read`. `content.manage` is reserved for future content-admin routes.
+
+`GET /api/auth/me` (and the `user` object on login and refresh) includes `role`, `roleName`, `permissions`, `extraPermissions`, `plan`, `planExpiresAt`, and `planExpired`. `user.plans` is still the learning schedule. `user.plan` is the subscription plan. New accounts, and existing accounts with no plan, reference the seeded `free` plan. Plan `limits` are hints for the client; other routes do not enforce them yet.
+
+`PUT /api/admin/users/:id/permissions` replaces extra grants. It does not remove permissions that come from the role. Demoting the last `admin` returns `409 LAST_ADMIN`.
+
 ## Learning path, locking and points
 
 - Podcasts, grammar, listening and speaking open one by one (`src/utils/sequence.js`): inside a level only the next

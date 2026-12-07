@@ -8,6 +8,7 @@ import RefreshToken from "../models/refreshTokenModel.js";
 import { sendMail } from "../utils/sendMail.js";
 import { accountExistsEmail, frontendUrl, passwordChangedEmail, resetEmail, verifyEmail as verifyTemplate, welcomeEmail } from "../utils/emailTemplates.js";
 import { publicUser } from "../utils/publicUser.js";
+import { attachAccess, createRegisteredUser } from "../utils/access.js";
 import { touchStreak } from "../utils/activity.js";
 import { DEFAULT_TASKS } from "../utils/activity.js";
 import {
@@ -93,7 +94,7 @@ export async function register(req, res, next) {
     if (!existing && (await User.exists({ username }))) return res.status(409).json({ code: "USERNAME_TAKEN" });
     if (!existing) {
       const raw = randomToken(32);
-      const user = await User.create({
+      const user = await createRegisteredUser({
         name: username,
         username,
         email,
@@ -156,6 +157,7 @@ export async function login(req, res, next) {
     await user.save();
     const refresh = await issueRefresh(user._id);
     setAuthCookies(res, signAccess(user), refresh);
+    await attachAccess(user);
     res.json({ user: publicUser(user) });
   } catch (error) {
     next(error);
@@ -188,6 +190,7 @@ export async function refresh(req, res, next) {
     stored.replacedBy = hashToken(nextRaw);
     await stored.save();
     setAuthCookies(res, signAccess(user), nextRaw);
+    await attachAccess(user);
     res.json({ user: publicUser(user) });
   } catch (error) {
     next(error);
@@ -211,6 +214,7 @@ export async function me(req, res) {
   } catch {
     /* streak is best-effort */
   }
+  await attachAccess(req.user);
   res.json({ user: publicUser(req.user) });
 }
 

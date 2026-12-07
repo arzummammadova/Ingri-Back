@@ -37,6 +37,12 @@ export const loginLimiter = rateLimit({
   limit: 10,
 });
 
+export const adminLimiter = rateLimit({
+  ...common,
+  windowMs: 15 * 60 * 1000,
+  limit: 300,
+});
+
 export const notesLimiter = rateLimit({
   ...common,
   windowMs: 15 * 60 * 1000,

@@ -25,6 +25,7 @@ import progressRouter from "./src/routers/progressRouter.js";
 import leaderboardRouter from "./src/routers/leaderboardRouter.js";
 import profileRouter from "./src/routers/profileRouter.js";
 import adminRouter from "./src/routers/adminRouter.js";
+import planRouter from "./src/routers/planRouter.js";
 import noteRouter from "./src/routers/noteRouter.js";
 import flashcardRouter from "./src/routers/flashcardRouter.js";
 import chatRouter from "./src/routers/chatRouter.js";
@@ -97,6 +98,7 @@ app.use("/api/progress", progressRouter);
 app.use("/api/leaderboard", leaderboardRouter);
 app.use("/api/profile", profileRouter);
 app.use("/api/admin", adminRouter);
+app.use("/api/plans", planRouter);
 app.use("/api/notes", noteRouter);
 app.use("/api/flashcards", flashcardRouter);
 app.use("/api/chat", chatRouter);
@@ -132,6 +134,12 @@ connectDB()
       await backfillUsernames(User);
     } catch (error) {
       console.warn("[username] backfill skipped:", error.message);
+    }
+    try {
+      const { ensureAccessControl } = await import("./src/seed/accessControl.js");
+      await ensureAccessControl();
+    } catch (error) {
+      console.warn("[access] setup skipped:", error.message);
     }
     startReminderScheduler();
     app.listen(port, () => {

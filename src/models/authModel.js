@@ -42,7 +42,15 @@ const userSchema = new mongoose.Schema(
     avatarPreset: { type: String, default: "aysel" },
     avatarUrl: { type: String, default: "" },
     gender: { type: String, enum: ["female", "male", ""], default: "" },
-    role: { type: String, enum: ["user", "admin"], default: "user" },
+    /** Role slug (`user`, `admin`, or a custom role). Existing rows stay valid. */
+    role: { type: String, default: "user", lowercase: true, trim: true, maxlength: 40, index: true },
+    /** Extra grants on top of the role. They never remove a permission the role already has. */
+    extraPermissions: { type: [String], default: [] },
+    /** Subscription plan. Learning schedules stay on `plans`. */
+    plan: { type: mongoose.Schema.Types.ObjectId, ref: "Plan", default: null, index: true },
+    planExpiresAt: { type: Date, default: null },
+    /** Set only on the winning first registration so two signups cannot both become admin. */
+    bootstrapAdmin: { type: Boolean, select: false },
     isVerified: { type: Boolean, default: false },
     verifyTokenHash: { type: String, select: false },
     verifyTokenExpires: { type: Date, select: false },
@@ -78,6 +86,11 @@ const userSchema = new mongoose.Schema(
     },
   },
   { timestamps: true },
+);
+
+userSchema.index(
+  { bootstrapAdmin: 1 },
+  { unique: true, partialFilterExpression: { bootstrapAdmin: true } },
 );
 
 userSchema.pre("validate", async function ensureUsername() {
