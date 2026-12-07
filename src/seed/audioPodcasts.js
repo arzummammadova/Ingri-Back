@@ -4,6 +4,1353 @@
  * Negative order + publishedAt put these first and mark them as new.
  */
 export const audioPodcasts = [
+
+  {
+    "slug": "honey-never-goes-bad",
+    "title": "The Honey That Never Goes Bad",
+    "titleAz": "Heç vaxt xarab olmayan bal",
+    "level": "A2",
+    "alsoFor": [
+      "B1"
+    ],
+    "minutes": 4,
+    "durationSec": 191,
+    "accent": "peach",
+    "order": -14,
+    "audioUrl": "/audio/podcasts/honey-never-goes-bad.mp3",
+    "transcriptAvailable": true,
+    "publishedAt": "2026-12-07T17:30:00.000Z",
+    "summary": "Maya and Leo talk about a sweet secret: why honey can stay good to eat for thousands of years.",
+    "summaryAz": "Maya və Leo şirin bir sirdən danışır: bal niyə minlərlə il yeməli qala bilir.",
+    "sentences": [
+      {
+        "speaker": "Maya",
+        "en": "Hello, and welcome to the Ingri English Podcast. I'm Maya.",
+        "az": "Salam, Ingri English Podcast-a xoş gəldin. Mən Mayayam.",
+        "start": 0.0,
+        "end": 4.61
+      },
+      {
+        "speaker": "Leo",
+        "en": "And I'm Leo. Today's story is short and sweet. It's about honey. And at the end, we have some new words for you.",
+        "az": "Mən də Leo. Bu günkü hekayə qısa və şirindir. Söhbət baldan gedir. Sonda isə sənin üçün bir neçə yeni söz var.",
+        "start": 4.96,
+        "end": 12.09
+      },
+      {
+        "speaker": "Maya",
+        "en": "Leo, do you have honey at home?",
+        "az": "Leo, evdə balın var?",
+        "start": 12.44,
+        "end": 14.79
+      },
+      {
+        "speaker": "Leo",
+        "en": "Yes! I put it in my tea every morning. Why?",
+        "az": "Bəli! Hər səhər çayıma qoyuram. Niyə soruşursan?",
+        "start": 15.14,
+        "end": 18.55
+      },
+      {
+        "speaker": "Maya",
+        "en": "Because honey has a very special secret. It never goes bad.",
+        "az": "Çünki balın çox xüsusi bir sirri var. O, heç vaxt xarab olmur.",
+        "start": 18.9,
+        "end": 23.6
+      },
+      {
+        "speaker": "Leo",
+        "en": "Never? Not after one year? Not after ten years?",
+        "az": "Heç vaxt? Bir ildən sonra da yox? On ildən sonra da yox?",
+        "start": 23.95,
+        "end": 27.87
+      },
+      {
+        "speaker": "Maya",
+        "en": "Never. Scientists found honey in a very old place in Egypt. The honey was three thousand years old. And it was still good to eat!",
+        "az": "Heç vaxt. Alimlər Misirdə çox qədim bir yerdə bal tapdılar. Bal üç min illik idi. Və hələ də yeməyə yararlı idi!",
+        "start": 28.22,
+        "end": 38.05
+      },
+      {
+        "speaker": "Leo",
+        "en": "Wow! My bread is old after one week!",
+        "az": "Vay! Mənim çörəyim bir həftədən sonra köhnəlir!",
+        "start": 38.4,
+        "end": 41.69
+      },
+      {
+        "speaker": "Maya",
+        "en": "So why doesn't honey go bad? There are three reasons. First, honey has very little water. Bacteria need water to live. Without water, they die.",
+        "az": "Bəs bal niyə xarab olmur? Üç səbəb var. Birincisi, balda su çox azdır. Bakteriyaların yaşamaq üçün suya ehtiyacı var. Susuz onlar ölür.",
+        "start": 42.04,
+        "end": 53.58
+      },
+      {
+        "speaker": "Leo",
+        "en": "OK. What is the second reason?",
+        "az": "Aydındır. İkinci səbəb nədir?",
+        "start": 53.93,
+        "end": 56.44
+      },
+      {
+        "speaker": "Maya",
+        "en": "Honey is very sweet. It has a lot of sugar, and too much sugar is bad for bacteria. They can't grow in it.",
+        "az": "Bal çox şirindir. İçində çoxlu şəkər var, həddindən artıq şəkər isə bakteriyalar üçün pisdir. Onlar orada böyüyə bilmir.",
+        "start": 56.79,
+        "end": 64.47
+      },
+      {
+        "speaker": "Leo",
+        "en": "And the third reason?",
+        "az": "Bəs üçüncü səbəb?",
+        "start": 64.82,
+        "end": 65.94
+      },
+      {
+        "speaker": "Maya",
+        "en": "The bees! When bees make honey, they add a special liquid from their bodies. It helps to keep bad things away.",
+        "az": "Arılar! Arılar bal hazırlayanda bədənlərindən xüsusi bir maye əlavə edir. Bu maye pis şeyləri uzaq tutmağa kömək edir.",
+        "start": 66.29,
+        "end": 74.13
+      },
+      {
+        "speaker": "Leo",
+        "en": "So the bees make it strong. Clever bees! Is there a tip for keeping honey at home?",
+        "az": "Deməli, arılar onu möhkəm edir. Ağıllı arılar! Balı evdə saxlamaq üçün bir tövsiyə var?",
+        "start": 74.48,
+        "end": 80.22
+      },
+      {
+        "speaker": "Maya",
+        "en": "Yes. Keep the jar closed. If water gets in, honey can change. Sometimes honey becomes hard, with small crystals. That's normal. Just put the jar in warm water.",
+        "az": "Bəli. Bankanı bağlı saxla. Su girsə, bal dəyişə bilər. Bəzən bal bərkiyir və içində kiçik kristallar əmələ gəlir. Bu normaldır. Bankanı sadəcə isti suya qoy.",
+        "start": 80.57,
+        "end": 92.14
+      },
+      {
+        "speaker": "Leo",
+        "en": "Good tip! So honey is a food that can last for thousands of years.",
+        "az": "Yaxşı tövsiyədir! Deməli, bal minlərlə il davam edə bilən bir yeməkdir.",
+        "start": 92.49,
+        "end": 97.35
+      },
+      {
+        "speaker": "Maya",
+        "en": "Yes. So next time you eat honey, remember: it is a very special food.",
+        "az": "Bəli. Ona görə növbəti dəfə bal yeyəndə yadında saxla: bu, çox xüsusi bir yeməkdir.",
+        "start": 97.7,
+        "end": 103.51
+      },
+      {
+        "speaker": "Leo",
+        "en": "Now let's look at today's new words. I'll say the word, and Maya will give a short meaning and an example.",
+        "az": "İndi bu günün yeni sözlərinə baxaq. Mən sözü deyəcəyəm, Maya isə qısa mənasını və nümunəni verəcək.",
+        "start": 104.11,
+        "end": 110.3
+      },
+      {
+        "speaker": "Maya",
+        "en": "The first word is secret. A secret is something that most people don't know. Example: My friend told me a secret.",
+        "az": "Birinci söz secret-dir. Secret çoxlarının bilmədiyi şeydir. Nümunə: Dostum mənə bir sirr dedi.",
+        "start": 110.65,
+        "end": 120.04
+      },
+      {
+        "speaker": "Leo",
+        "en": "Bacteria. Bacteria are very small living things. Some of them make us sick. Example: Wash your hands to stop the bacteria.",
+        "az": "Bacteria. Bakteriyalar çox kiçik canlılardır. Bəziləri bizi xəstə edir. Nümunə: Bakteriyaların qarşısını almaq üçün əllərini yu.",
+        "start": 120.39,
+        "end": 130.06
+      },
+      {
+        "speaker": "Maya",
+        "en": "Sweet. If food is sweet, it has sugar in it. Example: This cake is too sweet for me.",
+        "az": "Sweet. Yemək şirindirsə, içində şəkər var. Nümunə: Bu tort mənim üçün çox şirindir.",
+        "start": 130.41,
+        "end": 137.62
+      },
+      {
+        "speaker": "Leo",
+        "en": "Jar. A jar is a glass container with a lid. Example: There is a jar of honey on the table.",
+        "az": "Jar. Jar qapağı olan şüşə qabdır. Nümunə: Masanın üstündə bir banka bal var.",
+        "start": 137.97,
+        "end": 145.4
+      },
+      {
+        "speaker": "Maya",
+        "en": "Last. To last means to stay good or to continue for a long time. Example: These shoes will last for years.",
+        "az": "Last. To last yaxşı qalmaq və ya uzun müddət davam etmək deməkdir. Nümunə: Bu ayaqqabılar illərlə dayanacaq.",
+        "start": 145.75,
+        "end": 154.84
+      },
+      {
+        "speaker": "Leo",
+        "en": "Hard. If something is hard, it is not soft. Example: The bread was hard after two days.",
+        "az": "Hard. Bir şey hard-dırsa, yumşaq deyil. Nümunə: Çörək iki gündən sonra bərkimişdi.",
+        "start": 155.19,
+        "end": 162.88
+      },
+      {
+        "speaker": "Maya",
+        "en": "Normal. If something is normal, it is usual. Nothing is wrong. Example: It's normal to feel nervous before a test.",
+        "az": "Normal. Bir şey normaldırsa, adidir. Heç bir problem yoxdur. Nümunə: İmtahandan əvvəl həyəcanlanmaq normaldır.",
+        "start": 163.23,
+        "end": 172.24
+      },
+      {
+        "speaker": "Leo",
+        "en": "And the last word is tip. A tip is a small piece of useful advice. Example: Can you give me a tip for learning English?",
+        "az": "Və son söz tip-dir. Tip kiçik faydalı məsləhətdir. Nümunə: İngilis dili öyrənmək üçün mənə bir məsləhət verə bilərsən?",
+        "start": 172.59,
+        "end": 181.17
+      },
+      {
+        "speaker": "Maya",
+        "en": "That's all for today. Listen again, and try to use these words in your own sentences.",
+        "az": "Bu günlük bu qədər. Yenidən qulaq as və bu sözləri öz cümlələrində işlətməyə çalış.",
+        "start": 181.67,
+        "end": 187.02
+      },
+      {
+        "speaker": "Leo",
+        "en": "Thanks for listening to the Ingri English Podcast. See you next time!",
+        "az": "Ingri English Podcast-a qulaq asdığın üçün təşəkkürlər. Növbəti dəfəyə qədər!",
+        "start": 187.37,
+        "end": 191.34
+      }
+    ],
+    "glossary": [
+      {
+        "en": "secret",
+        "az": "sirr",
+        "ipa": "/ˈsiːkrət/",
+        "example": "My friend told me a secret."
+      },
+      {
+        "en": "bacteria",
+        "az": "bakteriyalar",
+        "ipa": "/bækˈtɪəriə/",
+        "example": "Wash your hands to stop the bacteria."
+      },
+      {
+        "en": "sweet",
+        "az": "şirin",
+        "ipa": "/swiːt/",
+        "example": "This cake is too sweet for me."
+      },
+      {
+        "en": "jar",
+        "az": "banka, şüşə qab",
+        "ipa": "/dʒɑː/",
+        "example": "There is a jar of honey on the table."
+      },
+      {
+        "en": "last",
+        "az": "davam etmək, dayanmaq",
+        "ipa": "/lɑːst/",
+        "example": "These shoes will last for years."
+      },
+      {
+        "en": "hard",
+        "az": "bərk",
+        "ipa": "/hɑːd/",
+        "example": "The bread was hard after two days."
+      },
+      {
+        "en": "normal",
+        "az": "normal, adi",
+        "ipa": "/ˈnɔːməl/",
+        "example": "It's normal to feel nervous before a test."
+      },
+      {
+        "en": "tip",
+        "az": "məsləhət",
+        "ipa": "/tɪp/",
+        "example": "Can you give me a tip for learning English?"
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "How old was the honey that scientists found in Egypt?",
+        "promptAz": "Alimlərin Misirdə tapdığı bal neçə yaşında idi?",
+        "options": [
+          "One hundred years old",
+          "Three thousand years old",
+          "Ten years old",
+          "One year old"
+        ],
+        "answer": 1,
+        "explain": "The honey was three thousand years old and still good to eat.",
+        "explainAz": "Bal üç min illik idi və hələ də yeməyə yararlı idi."
+      },
+      {
+        "prompt": "Why can't bacteria live in honey easily?",
+        "promptAz": "Bakteriyalar balda niyə asanlıqla yaşaya bilmir?",
+        "options": [
+          "Honey has very little water",
+          "Honey is always cold",
+          "Honey is very bitter",
+          "Honey has no sugar"
+        ],
+        "answer": 0,
+        "explain": "Honey has very little water and a lot of sugar, so bacteria can't grow.",
+        "explainAz": "Balda su çox az, şəkər isə çoxdur, ona görə bakteriyalar böyüyə bilmir."
+      },
+      {
+        "prompt": "What do bees add to honey?",
+        "promptAz": "Arılar bala nə əlavə edir?",
+        "options": [
+          "Salt",
+          "A special liquid from their bodies",
+          "Milk",
+          "Flowers"
+        ],
+        "answer": 1,
+        "explain": "Bees add a special liquid that helps to keep bad things away.",
+        "explainAz": "Arılar pis şeyləri uzaq tutmağa kömək edən xüsusi maye əlavə edir."
+      },
+      {
+        "prompt": "Why should you keep the honey jar closed?",
+        "promptAz": "Bal bankasını niyə bağlı saxlamalısan?",
+        "options": [
+          "Water can get in and change the honey",
+          "Bees can come in",
+          "The honey will run away",
+          "The jar will be too light"
+        ],
+        "answer": 0,
+        "explain": "If water gets in, honey can change.",
+        "explainAz": "Su girsə, bal dəyişə bilər."
+      },
+      {
+        "prompt": "What can you do when honey becomes hard?",
+        "promptAz": "Bal bərkiyəndə nə edə bilərsən?",
+        "options": [
+          "Throw it away",
+          "Put the jar in warm water",
+          "Put it in the fridge",
+          "Add more sugar"
+        ],
+        "answer": 1,
+        "explain": "Hard honey with crystals is normal. Warm water helps.",
+        "explainAz": "Kristallı bərk bal normaldır. İsti su kömək edir."
+      }
+    ]
+  },
+  {
+    "slug": "why-time-feels-faster",
+    "title": "Why Does Time Go Faster as You Get Older?",
+    "titleAz": "Böyüdükcə vaxt niyə daha tez keçir?",
+    "level": "B1",
+    "alsoFor": [
+      "A2",
+      "B2"
+    ],
+    "minutes": 4,
+    "durationSec": 231,
+    "accent": "lilac",
+    "order": -13,
+    "audioUrl": "/audio/podcasts/why-time-feels-faster.mp3",
+    "transcriptAvailable": true,
+    "publishedAt": "2026-12-07T17:30:00.000Z",
+    "summary": "Maya and Leo explore why summers felt endless when we were kids, and what we can do to make our days feel longer.",
+    "summaryAz": "Maya və Leo uşaqlıqda yayın niyə sonsuz göründüyündən və günlərimizi necə daha uzun hiss edə biləcəyimizdən danışır.",
+    "sentences": [
+      {
+        "speaker": "Maya",
+        "en": "Hello, and welcome to the Ingri English Podcast. I'm Maya.",
+        "az": "Salam, Ingri English Podcast-a xoş gəldin. Mən Mayayam.",
+        "start": 0.0,
+        "end": 4.57
+      },
+      {
+        "speaker": "Leo",
+        "en": "And I'm Leo. Today we have a short, interesting story for you — and some useful new words at the end.",
+        "az": "Mən də Leo. Bu gün sənin üçün qısa, maraqlı bir hekayə və sonda bir neçə faydalı yeni söz var.",
+        "start": 4.92,
+        "end": 11.34
+      },
+      {
+        "speaker": "Maya",
+        "en": "Leo, how old were you when summer felt endless?",
+        "az": "Leo, yay sənə sonsuz göründüyü vaxt neçə yaşın var idi?",
+        "start": 11.69,
+        "end": 15.51
+      },
+      {
+        "speaker": "Leo",
+        "en": "About ten, I think. Summer holidays felt like a whole year! Now I blink, and it's already autumn.",
+        "az": "Təxminən on yaşım, yəqin. Yay tətili bütöv bir il kimi hiss olunurdu! İndi göz qırpıram, artıq payızdır.",
+        "start": 15.86,
+        "end": 23.15
+      },
+      {
+        "speaker": "Maya",
+        "en": "You're not alone. Almost everyone says that time moves faster as they get older. And scientists have a few ideas about why.",
+        "az": "Sən tək deyilsən. Demək olar ki, hamı böyüdükcə vaxtın daha tez keçdiyini deyir. Alimlərin də bunun səbəbi barədə bir neçə fikri var.",
+        "start": 23.5,
+        "end": 32.08
+      },
+      {
+        "speaker": "Leo",
+        "en": "Okay, I'm listening. Is it just in our heads?",
+        "az": "Yaxşı, qulaq asıram. Bu, sadəcə bizim beynimizdədir?",
+        "start": 32.43,
+        "end": 36.08
+      },
+      {
+        "speaker": "Maya",
+        "en": "Partly, yes. The first idea is about proportion. When you're ten, one year is ten percent of your whole life. When you're fifty, one year is only two percent. So a year feels smaller.",
+        "az": "Qismən, bəli. Birinci fikir nisbətlə bağlıdır. On yaşında olanda bir il bütün həyatının on faizidir. Əlli yaşında isə bir il cəmi iki faizdir. Ona görə il daha kiçik hiss olunur.",
+        "start": 36.43,
+        "end": 49.88
+      },
+      {
+        "speaker": "Leo",
+        "en": "Hmm, that makes sense. A year is a smaller piece of the story.",
+        "az": "Hmm, məntiqlidir. İl hekayənin daha kiçik bir hissəsidir.",
+        "start": 50.23,
+        "end": 54.76
+      },
+      {
+        "speaker": "Maya",
+        "en": "The second idea is about new experiences. When we're young, everything is new: the first day at school, the first bike, the first trip. Our brain pays close attention to new things, and it saves many memories.",
+        "az": "İkinci fikir yeni təcrübələrlə bağlıdır. Gənc olanda hər şey yenidir: məktəbin ilk günü, ilk velosiped, ilk səyahət. Beynimiz yeni şeylərə yaxından diqqət yetirir və çoxlu xatirə saxlayır.",
+        "start": 55.11,
+        "end": 69.78
+      },
+      {
+        "speaker": "Leo",
+        "en": "And as adults, we repeat the same routine every day. Same road to work, same coffee, same screen.",
+        "az": "Böyüklər kimi isə hər gün eyni gündəlik qaydanı təkrarlayırıq. Eyni iş yolu, eyni qəhvə, eyni ekran.",
+        "start": 70.13,
+        "end": 77.21
+      },
+      {
+        "speaker": "Maya",
+        "en": "Exactly. When the days are similar, the brain makes fewer new memories. Later, when you look back, there isn't much there, so the time feels short.",
+        "az": "Elədir. Günlər bir-birinə oxşayanda beyin daha az yeni xatirə yaradır. Sonra geriyə baxanda orada çox şey olmur, ona görə vaxt qısa görünür.",
+        "start": 77.56,
+        "end": 87.25
+      },
+      {
+        "speaker": "Leo",
+        "en": "That's true! A trip to the mountains last year felt like a whole month when I remembered it.",
+        "az": "Düzdür! Keçən il dağlara səyahət xatırlayanda sanki bütöv bir ay kimi gəlirdi.",
+        "start": 87.6,
+        "end": 92.84
+      },
+      {
+        "speaker": "Maya",
+        "en": "Right. And there's a third idea: attention. When you're bored, you check the clock all the time, so time feels slow. When you're busy, you forget the clock, and time seems to fly.",
+        "az": "Düzdür. Üçüncü fikir isə diqqətlə bağlıdır. Darıxanda saata tez-tez baxırsan, ona görə vaxt yavaş keçir. Məşğul olanda saatı unudursan və vaxt sanki uçur.",
+        "start": 93.19,
+        "end": 106.13
+      },
+      {
+        "speaker": "Leo",
+        "en": "So is there any way to slow time down?",
+        "az": "Bəs vaxtı yavaşlatmağın bir yolu varmı?",
+        "start": 106.48,
+        "end": 109.47
+      },
+      {
+        "speaker": "Maya",
+        "en": "There's a simple trick: try new things. Take a different road, learn a new skill, visit a new place. Your brain will notice more, and your life will feel longer.",
+        "az": "Sadə bir hiylə var: yeni şeylər sına. Başqa yolla get, yeni bir bacarıq öyrən, yeni bir yerə get. Beynin daha çox şey fərq edəcək və həyatın daha uzun hiss olunacaq.",
+        "start": 109.82,
+        "end": 121.2
+      },
+      {
+        "speaker": "Leo",
+        "en": "That's good news for English learners. A new language is a new experience every day!",
+        "az": "Bu, ingilis dili öyrənənlər üçün yaxşı xəbərdir. Yeni dil hər gün yeni bir təcrübədir!",
+        "start": 121.55,
+        "end": 126.91
+      },
+      {
+        "speaker": "Maya",
+        "en": "Exactly. So keep learning, and your year will feel richer.",
+        "az": "Elədir. Ona görə öyrənməyə davam et, ilin daha zəngin hiss olunacaq.",
+        "start": 127.26,
+        "end": 131.96
+      },
+      {
+        "speaker": "Leo",
+        "en": "Now let's look at today's new words. I'll say the word, and Maya will give a short meaning and an example.",
+        "az": "İndi bu günün yeni sözlərinə baxaq. Mən sözü deyəcəyəm, Maya isə qısa mənasını və nümunəni verəcək.",
+        "start": 132.56,
+        "end": 138.72
+      },
+      {
+        "speaker": "Maya",
+        "en": "The first word is endless. If something is endless, it never seems to stop. Example: The road in the desert looked endless.",
+        "az": "Birinci söz endless-dir. Bir şey endless-dirsə, sanki heç vaxt bitmir. Nümunə: Səhradakı yol sonsuz görünürdü.",
+        "start": 139.07,
+        "end": 148.83
+      },
+      {
+        "speaker": "Leo",
+        "en": "Blink. To blink means to close and open your eyes very quickly. Example: She blinked in the bright light.",
+        "az": "Blink. To blink gözləri çox tez yumub açmaq deməkdir. Nümunə: O, parlaq işıqda göz qırpdı.",
+        "start": 149.18,
+        "end": 157.05
+      },
+      {
+        "speaker": "Maya",
+        "en": "Experience. An experience is something that happens to you. Example: Living abroad was a great experience.",
+        "az": "Experience. Experience başına gələn hadisədir. Nümunə: Xaricdə yaşamaq əla təcrübə idi.",
+        "start": 157.4,
+        "end": 165.61
+      },
+      {
+        "speaker": "Leo",
+        "en": "Memory. A memory is something you remember from the past. Example: My best memory is a trip with my family.",
+        "az": "Memory. Memory keçmişdən xatırladığın şeydir. Nümunə: Ən yaxşı xatirəm ailəmlə səyahətdir.",
+        "start": 165.96,
+        "end": 174.08
+      },
+      {
+        "speaker": "Maya",
+        "en": "Similar. If two things are similar, they are almost the same. Example: Our phones are very similar.",
+        "az": "Similar. İki şey similar-dırsa, demək olar ki, eynidir. Nümunə: Bizim telefonlarımız çox oxşardır.",
+        "start": 174.43,
+        "end": 182.19
+      },
+      {
+        "speaker": "Leo",
+        "en": "Bored. If you feel bored, you are not interested in what you are doing. Example: I was bored during the long meeting.",
+        "az": "Bored. Bored olursansa, etdiyin işə maraq göstərmirsən. Nümunə: Uzun iclas zamanı darıxırdım.",
+        "start": 182.54,
+        "end": 191.25
+      },
+      {
+        "speaker": "Maya",
+        "en": "Routine. A routine is the things you do every day in the same way. Example: My morning routine is simple: coffee and a short walk.",
+        "az": "Routine. Routine hər gün eyni cür etdiyin işlərdir. Nümunə: Səhər qaydam sadədir: qəhvə və qısa gəzinti.",
+        "start": 191.6,
+        "end": 201.56
+      },
+      {
+        "speaker": "Leo",
+        "en": "Skill. A skill is something you can do well because you learned it. Example: Cooking is a useful skill.",
+        "az": "Skill. Skill öyrəndiyin üçün yaxşı bacardığın şeydir. Nümunə: Yemək bişirmək faydalı bacarıqdır.",
+        "start": 201.91,
+        "end": 209.49
+      },
+      {
+        "speaker": "Maya",
+        "en": "And the last word is trick. A trick is a clever way to do something. Example: Here's a trick to remember new words: use them in a sentence.",
+        "az": "Və son söz trick-dir. Trick bir işi görməyin ağıllı yoludur. Nümunə: Yeni sözləri yadda saxlamaq üçün bir hiylə: onları cümlədə işlət.",
+        "start": 209.84,
+        "end": 220.18
+      },
+      {
+        "speaker": "Leo",
+        "en": "That's all for today. Listen again if you want, and try to notice these words in real life.",
+        "az": "Bu günlük bu qədər. İstəsən yenidən qulaq as və bu sözləri real həyatda fərqinə varmağa çalış.",
+        "start": 220.68,
+        "end": 226.11
+      },
+      {
+        "speaker": "Maya",
+        "en": "Thanks for listening to the Ingri English Podcast. See you next time!",
+        "az": "Ingri English Podcast-a qulaq asdığın üçün təşəkkürlər. Növbəti dəfəyə qədər!",
+        "start": 226.46,
+        "end": 230.6
+      }
+    ],
+    "glossary": [
+      {
+        "en": "endless",
+        "az": "sonsuz",
+        "ipa": "/ˈendləs/",
+        "example": "The road in the desert looked endless."
+      },
+      {
+        "en": "blink",
+        "az": "göz qırpmaq",
+        "ipa": "/blɪŋk/",
+        "example": "She blinked in the bright light."
+      },
+      {
+        "en": "experience",
+        "az": "təcrübə, yaşantı",
+        "ipa": "/ɪkˈspɪəriəns/",
+        "example": "Living abroad was a great experience."
+      },
+      {
+        "en": "memory",
+        "az": "xatirə, yaddaş",
+        "ipa": "/ˈmeməri/",
+        "example": "My best memory is a trip with my family."
+      },
+      {
+        "en": "similar",
+        "az": "oxşar",
+        "ipa": "/ˈsɪmələ/",
+        "example": "Our phones are very similar."
+      },
+      {
+        "en": "bored",
+        "az": "darıxmış, bezmiş",
+        "ipa": "/bɔːd/",
+        "example": "I was bored during the long meeting."
+      },
+      {
+        "en": "routine",
+        "az": "gündəlik qayda, rutin",
+        "ipa": "/ruːˈtiːn/",
+        "example": "My morning routine is simple: coffee and a short walk."
+      },
+      {
+        "en": "skill",
+        "az": "bacarıq",
+        "ipa": "/skɪl/",
+        "example": "Cooking is a useful skill."
+      },
+      {
+        "en": "trick",
+        "az": "hiylə, ağıllı üsul",
+        "ipa": "/trɪk/",
+        "example": "Here's a trick to remember new words: use them in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "According to the first idea, why does a year feel shorter when you are older?",
+        "promptAz": "Birinci fikrə görə, böyüdükcə il niyə daha qısa hiss olunur?",
+        "options": [
+          "Because days are shorter",
+          "Because a year is a smaller part of your life",
+          "Because we sleep more",
+          "Because clocks move faster"
+        ],
+        "answer": 1,
+        "explain": "At fifty, one year is only two percent of your life.",
+        "explainAz": "Əlli yaşında bir il həyatın cəmi iki faizidir."
+      },
+      {
+        "prompt": "Why does the brain make more memories when we are young?",
+        "promptAz": "Gənc olanda beyin niyə daha çox xatirə yaradır?",
+        "options": [
+          "Everything is new",
+          "We have more free time",
+          "We eat less",
+          "We read more books"
+        ],
+        "answer": 0,
+        "explain": "The brain pays close attention to new things and saves many memories.",
+        "explainAz": "Beyin yeni şeylərə yaxından diqqət yetirir və çoxlu xatirə saxlayır."
+      },
+      {
+        "prompt": "What happens when your days are very similar?",
+        "promptAz": "Günlərin bir-birinə çox oxşayanda nə baş verir?",
+        "options": [
+          "You remember more",
+          "The brain makes fewer new memories",
+          "You sleep better",
+          "Time stops"
+        ],
+        "answer": 1,
+        "explain": "With fewer new memories, looking back makes time feel short.",
+        "explainAz": "Yeni xatirələr az olanda geriyə baxanda vaxt qısa görünür."
+      },
+      {
+        "prompt": "When does time feel slow, according to the podcast?",
+        "promptAz": "Podkasta görə, vaxt nə vaxt yavaş hiss olunur?",
+        "options": [
+          "When you are busy",
+          "When you are asleep",
+          "When you are bored and check the clock",
+          "When you are on holiday"
+        ],
+        "answer": 2,
+        "explain": "Bored people check the clock all the time, so time feels slow.",
+        "explainAz": "Darıxan insanlar saata tez-tez baxır, ona görə vaxt yavaş keçir."
+      },
+      {
+        "prompt": "What is Maya's trick to make life feel longer?",
+        "promptAz": "Maya-nın həyatı daha uzun hiss etdirmək üçün hiyləsi nədir?",
+        "options": [
+          "Sleep more",
+          "Avoid clocks",
+          "Try new things",
+          "Work harder"
+        ],
+        "answer": 2,
+        "explain": "New experiences make the brain notice more.",
+        "explainAz": "Yeni təcrübələr beynin daha çox şey fərq etməsinə kömək edir."
+      }
+    ]
+  },
+  {
+    "slug": "why-yawning-spreads",
+    "title": "Why Is Yawning Contagious?",
+    "titleAz": "Esnəmək niyə yoluxucudur?",
+    "level": "B1",
+    "alsoFor": [
+      "A2",
+      "B2"
+    ],
+    "minutes": 4,
+    "durationSec": 232,
+    "accent": "mint",
+    "order": -12,
+    "audioUrl": "/audio/podcasts/why-yawning-spreads.mp3",
+    "transcriptAvailable": true,
+    "publishedAt": "2026-12-07T17:30:00.000Z",
+    "summary": "Maya and Leo ask why one yawn can start a chain in a room, and what this simple act may say about empathy.",
+    "summaryAz": "Maya və Leo bir esnəmənin otaqda niyə zəncir yarada biləcəyindən və bu sadə hərəkətin empatiya haqqında nə dediyindən danışır.",
+    "sentences": [
+      {
+        "speaker": "Maya",
+        "en": "Hello, and welcome to the Ingri English Podcast. I'm Maya.",
+        "az": "Salam, Ingri English Podcast-a xoş gəldin. Mən Mayayam.",
+        "start": 0.0,
+        "end": 4.48
+      },
+      {
+        "speaker": "Leo",
+        "en": "And I'm Leo. Today we have a short, interesting story for you — and some useful new words at the end.",
+        "az": "Mən də Leo. Bu gün sənin üçün qısa, maraqlı bir hekayə və sonda bir neçə faydalı yeni söz var.",
+        "start": 4.83,
+        "end": 11.03
+      },
+      {
+        "speaker": "Maya",
+        "en": "Leo, have you ever yawned... just because someone next to you yawned?",
+        "az": "Leo, heç yanındakı biri esnədiyi üçün özün də esnəmisən?",
+        "start": 11.38,
+        "end": 16.14
+      },
+      {
+        "speaker": "Leo",
+        "en": "Yes! And now that you said the word \"yawn,\" I already feel one coming. Please don't yawn, listeners!",
+        "az": "Bəli! İndi sən “yawn” sözünü deyən kimi, artıq bir esnəmə gəlir. Dinləyicilər, xahiş edirəm esnəməyin!",
+        "start": 16.49,
+        "end": 23.47
+      },
+      {
+        "speaker": "Maya",
+        "en": "Too late for me. Scientists say this is very common. When we see a yawn, or even hear one, or read about it, many of us start to yawn too.",
+        "az": "Mənim üçün artıq gecdir. Alimlər deyir ki, bu, çox yaygındır. Esnəməni görəndə, hətta eşidəndə, ya da oxuyanda, çoxumuz da esnəməyə başlayırıq.",
+        "start": 23.82,
+        "end": 34.85
+      },
+      {
+        "speaker": "Leo",
+        "en": "So it really is contagious? Like a cold?",
+        "az": "Yəni həqiqətən yoluxucudur? Soyuqdəymə kimi?",
+        "start": 35.2,
+        "end": 38.18
+      },
+      {
+        "speaker": "Maya",
+        "en": "Not exactly like a cold. You don't catch a virus. Your brain is copying a social signal. Some researchers think yawning helps a group stay in sync. If one person is tired or needs more air, the others may follow.",
+        "az": "Tam soyuqdəymə kimi deyil. Virus tutmursan. Beynin sosial bir siqnalı təqlid edir. Bəzi tədqiqatçılar hesab edir ki, esnəmək qrupun eyni ritmdə qalmasına kömək edir. Bir nəfər yorğundursa və ya daha çox havaya ehtiyacı varsa, digərləri də onu izləyə bilər.",
+        "start": 38.53,
+        "end": 53.96
+      },
+      {
+        "speaker": "Leo",
+        "en": "That would be useful for early humans. Everyone gets sleepy together, or more alert together.",
+        "az": "Bu, erkən insanlar üçün faydalı ola bilərdi. Hamı birlikdə yuxulu, ya da birlikdə daha ayıq olur.",
+        "start": 54.31,
+        "end": 60.24
+      },
+      {
+        "speaker": "Maya",
+        "en": "Exactly. And here's something surprising. We are more likely to copy the yawn of a friend or a family member than a stranger. Dogs can catch yawns from their owners too. Even some chimpanzees do it.",
+        "az": "Elədir. Və budur təəccüblü hissə. Yad birindən daha çox dostun və ya ailə üzvünün esnəməsini təqlid edirik. İtlər də sahiblərindən esnəmə “yaxalaya” bilir. Hətta bəzi şimpanzelər də bunu edir.",
+        "start": 60.59,
+        "end": 73.81
+      },
+      {
+        "speaker": "Leo",
+        "en": "So it may be connected to empathy — the ability to feel what someone else feels.",
+        "az": "Yəni bu, empatiya ilə bağlı ola bilər — başqasının nə hiss etdiyini duymaq bacarığı.",
+        "start": 74.16,
+        "end": 79.62
+      },
+      {
+        "speaker": "Maya",
+        "en": "That's one popular idea. People who score higher on empathy tests often catch yawns more easily. Young children under five usually don't catch them yet, perhaps because empathy is still developing.",
+        "az": "Bu, məşhur fikirlərdən biridir. Empatiya testlərində daha yüksək nəticə göstərənlər esnəməni daha asan “yaxalayır.” Beş yaşdan kiçik uşaqlar adətən hələ yoluxmur, bəlkə də ona görə ki, empatiya hələ inkişaf edir.",
+        "start": 79.97,
+        "end": 93.1
+      },
+      {
+        "speaker": "Leo",
+        "en": "But is that the only reason we yawn at all? I yawn when I'm tired, or when a room is too warm.",
+        "az": "Bəs ümumiyyətlə esnəməyimizin yeganə səbəbi budur? Yorğun olanda, ya da otaq çox isti olanda esnəyirəm.",
+        "start": 93.45,
+        "end": 99.5
+      },
+      {
+        "speaker": "Maya",
+        "en": "Good question. Scientists still don't agree on one answer. Yawning may cool the brain a little, or help us stay alert when we need to focus. The contagious part is only one piece of the puzzle.",
+        "az": "Yaxşı sual. Alimlər hələ də bir cavab üzərində razılaşmayıb. Esnəmək beyni bir az soyuda, ya da diqqət lazım olanda bizi ayıq saxlaya bilər. Yoluxucu hissə isə tapmacanın yalnız bir parçasıdır.",
+        "start": 99.85,
+        "end": 112.34
+      },
+      {
+        "speaker": "Leo",
+        "en": "I like that. A simple yawn is not so simple after all.",
+        "az": "Xoşuma gəldi. Sadə bir esnəmə axırda o qədər də sadə deyilmiş.",
+        "start": 112.69,
+        "end": 116.65
+      },
+      {
+        "speaker": "Maya",
+        "en": "Yes. So the next time a yawn travels around the room, smile. It may mean your brain is paying attention to the people around you.",
+        "az": "Bəli. Ona görə növbəti dəfə esnəmə otaqda dolaşanda gülümse. Bu, beyninin ətrafındakı insanlara diqqət yetirdiyi anlamına gələ bilər.",
+        "start": 117.0,
+        "end": 125.51
+      },
+      {
+        "speaker": "Leo",
+        "en": "Now let's look at today's new words. I'll say the word, and Maya will give a short meaning and an example.",
+        "az": "İndi bu günün yeni sözlərinə baxaq. Mən sözü deyəcəyəm, Maya isə qısa mənasını və nümunəni verəcək.",
+        "start": 126.11,
+        "end": 132.24
+      },
+      {
+        "speaker": "Maya",
+        "en": "The first word is yawn. To yawn means to open your mouth wide and take a deep breath, often when you are tired. Example: He yawned in the middle of the film.",
+        "az": "Birinci söz yawn-dur. To yawn yorğun olanda ağzını geniş açıb dərindən nəfəs almaq deməkdir. Nümunə: O, filmin ortasında esnədi.",
+        "start": 132.59,
+        "end": 144.78
+      },
+      {
+        "speaker": "Leo",
+        "en": "Contagious. If something is contagious, it spreads easily from one person to another. Example: Her laugh was so contagious that the whole table started laughing.",
+        "az": "Contagious. Bir şey contagious-dursa, birindən digərinə asanlıqla yayılır. Nümunə: Onun gülüşü o qədər yoluxucu idi ki, bütün masa gülməyə başladı.",
+        "start": 145.13,
+        "end": 156.46
+      },
+      {
+        "speaker": "Maya",
+        "en": "Signal. A signal is a sign that carries a message. Example: A red light is a signal to stop.",
+        "az": "Signal. Signal mesaj daşıyan işarədir. Nümunə: Qırmızı işıq dayanmaq siqnalıdır.",
+        "start": 156.81,
+        "end": 164.43
+      },
+      {
+        "speaker": "Leo",
+        "en": "Empathy. Empathy is the ability to understand and share another person's feelings. Example: She showed empathy when her friend was sad.",
+        "az": "Empathy. Empathy başqa insanın hisslərini anlamaq və bölüşmək bacarığıdır. Nümunə: Dostu kədərli olanda o, empatiya göstərdi.",
+        "start": 164.78,
+        "end": 174.59
+      },
+      {
+        "speaker": "Maya",
+        "en": "Stranger. A stranger is a person you do not know. Example: A kind stranger helped me with my bag.",
+        "az": "Stranger. Stranger tanımadığın şəxsdir. Nümunə: Xeyirxah bir yad adam çantamda mənə kömək etdi.",
+        "start": 174.94,
+        "end": 182.93
+      },
+      {
+        "speaker": "Leo",
+        "en": "Alert. If you are alert, you are awake and ready to notice things. Example: Drivers need to stay alert at night.",
+        "az": "Alert. Alert-sansan, oyaqsan və şeyləri fərq etməyə hazırsan. Nümunə: Sürücülər gecə ayıq qalmalıdır.",
+        "start": 183.28,
+        "end": 191.88
+      },
+      {
+        "speaker": "Maya",
+        "en": "Develop. To develop means to grow or to become more complete. Example: Children develop new skills every year.",
+        "az": "Develop. To develop böyümək və ya daha tamamlanmış olmaq deməkdir. Nümunə: Uşaqlar hər il yeni bacarıqlar inkişaf etdirir.",
+        "start": 192.23,
+        "end": 201.44
+      },
+      {
+        "speaker": "Leo",
+        "en": "Puzzle. A puzzle is a problem that is hard to understand or solve. Example: The ending of the story was a puzzle for me.",
+        "az": "Puzzle. Puzzle başa düşməsi və ya həll etməsi çətin olan problemdir. Nümunə: Hekayənin sonu mənim üçün bir tapmaca idi.",
+        "start": 201.79,
+        "end": 210.73
+      },
+      {
+        "speaker": "Maya",
+        "en": "And the last word is common. If something is common, it happens often, or many people do it. Example: It's common to feel nervous before a talk.",
+        "az": "Və son söz common-dur. Bir şey common-dursa, tez-tez baş verir, ya da çoxları onu edir. Nümunə: Çıxışdan əvvəl həyəcanlanmaq adi haldır.",
+        "start": 211.08,
+        "end": 221.81
+      },
+      {
+        "speaker": "Leo",
+        "en": "That's all for today. Listen again if you want, and try to notice these words in real life.",
+        "az": "Bu günlük bu qədər. İstəsən yenidən qulaq as və bu sözləri real həyatda fərqinə varmağa çalış.",
+        "start": 222.31,
+        "end": 227.58
+      },
+      {
+        "speaker": "Maya",
+        "en": "Thanks for listening to the Ingri English Podcast. See you next time!",
+        "az": "Ingri English Podcast-a qulaq asdığın üçün təşəkkürlər. Növbəti dəfəyə qədər!",
+        "start": 227.93,
+        "end": 231.98
+      }
+    ],
+    "glossary": [
+      {
+        "en": "yawn",
+        "az": "esnəmək, esnəmə",
+        "ipa": "/jɔːn/",
+        "example": "He yawned in the middle of the film."
+      },
+      {
+        "en": "contagious",
+        "az": "yoluxucu",
+        "ipa": "/kənˈteɪdʒəs/",
+        "example": "Her laugh was so contagious that the whole table started laughing."
+      },
+      {
+        "en": "signal",
+        "az": "siqnal, işarə",
+        "ipa": "/ˈsɪɡnəl/",
+        "example": "A red light is a signal to stop."
+      },
+      {
+        "en": "empathy",
+        "az": "empatiya",
+        "ipa": "/ˈempəθi/",
+        "example": "She showed empathy when her friend was sad."
+      },
+      {
+        "en": "stranger",
+        "az": "tanımadığı adam, yad",
+        "ipa": "/ˈstreɪndʒə/",
+        "example": "A kind stranger helped me with my bag."
+      },
+      {
+        "en": "alert",
+        "az": "ayıq, diqqətli",
+        "ipa": "/əˈlɜːt/",
+        "example": "Drivers need to stay alert at night."
+      },
+      {
+        "en": "develop",
+        "az": "inkişaf etmək",
+        "ipa": "/dɪˈveləp/",
+        "example": "Children develop new skills every year."
+      },
+      {
+        "en": "puzzle",
+        "az": "tapmaca, anlaşılmaz məsələ",
+        "ipa": "/ˈpʌzəl/",
+        "example": "The ending of the story was a puzzle for me."
+      },
+      {
+        "en": "common",
+        "az": "adi, yaygın",
+        "ipa": "/ˈkɒmən/",
+        "example": "It's common to feel nervous before a talk."
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "Is a contagious yawn the same as catching a cold?",
+        "promptAz": "Yoluxucu esnəmə soyuqdəymə tutmaqla eynidir?",
+        "options": [
+          "Yes, it is a virus",
+          "No, the brain is copying a social signal",
+          "Yes, but only in winter",
+          "No, because yawning is not real"
+        ],
+        "answer": 1,
+        "explain": "You don't catch a virus. Your brain copies a social signal.",
+        "explainAz": "Virus tutmursan. Beynin sosial bir siqnalı təqlid edir."
+      },
+      {
+        "prompt": "Whose yawn are we more likely to copy?",
+        "promptAz": "Kimin esnəməsini təqlid etmək ehtimalımız daha yüksəkdir?",
+        "options": [
+          "A stranger's yawn",
+          "A friend's or family member's yawn",
+          "Only a teacher's yawn",
+          "Only a baby's yawn"
+        ],
+        "answer": 1,
+        "explain": "We copy friends and family more often than strangers.",
+        "explainAz": "Yad insanlardan daha çox dost və ailə üzvlərini təqlid edirik."
+      },
+      {
+        "prompt": "Which animals can also catch yawns, according to the podcast?",
+        "promptAz": "Podkasta görə, hansı heyvanlar da esnəmə “yaxalaya” bilir?",
+        "options": [
+          "Only cats",
+          "Dogs and some chimpanzees",
+          "Only fish",
+          "Only birds"
+        ],
+        "answer": 1,
+        "explain": "Dogs can catch yawns from their owners, and some chimpanzees do it too.",
+        "explainAz": "İtlər sahiblərindən, bəzi şimpanzelər də esnəməni “yaxalaya” bilir."
+      },
+      {
+        "prompt": "Why might young children under five not catch yawns yet?",
+        "promptAz": "Beş yaşdan kiçik uşaqlar niyə hələ esnəməyə yoluxmaya bilər?",
+        "options": [
+          "They never feel tired",
+          "Empathy is still developing",
+          "They cannot open their mouths",
+          "They do not have a brain yet"
+        ],
+        "answer": 1,
+        "explain": "Empathy may still be developing at that age.",
+        "explainAz": "O yaşda empatiya hələ inkişaf edə bilər."
+      },
+      {
+        "prompt": "Besides spreading in a group, what else might a yawn do?",
+        "promptAz": "Qrupda yayılmaqdan başqa, esnəmə daha nə edə bilər?",
+        "options": [
+          "It always makes you hungry",
+          "It may cool the brain or help you stay alert",
+          "It stops you from sleeping",
+          "It makes time go faster"
+        ],
+        "answer": 1,
+        "explain": "Yawning may cool the brain a little, or help us stay alert.",
+        "explainAz": "Esnəmək beyni bir az soyuda, ya da bizi ayıq saxlaya bilər."
+      }
+    ]
+  },
+  {
+    "slug": "why-you-cant-remember-being-a-baby",
+    "title": "Why You Can't Remember Being a Baby",
+    "titleAz": "Niyə körpəliyini xatırlaya bilmirsən",
+    "level": "B2",
+    "alsoFor": [
+      "B1",
+      "C1"
+    ],
+    "minutes": 5,
+    "durationSec": 250,
+    "accent": "aqua",
+    "order": -11,
+    "audioUrl": "/audio/podcasts/why-you-cant-remember-being-a-baby.mp3",
+    "transcriptAvailable": true,
+    "publishedAt": "2026-12-07T17:30:00.000Z",
+    "summary": "Maya and Leo unpack infantile amnesia: why our earliest years leave almost no lasting memories, and what that means for how the brain grows.",
+    "summaryAz": "Maya və Leo infantil amneziyanı izah edir: ən erkən illərimiz niyə demək olar ki, heç bir davamlı xatirə buraxmır və bunun beynin inkişafı ilə nə əlaqəsi var.",
+    "sentences": [
+      {
+        "speaker": "Maya",
+        "en": "Hello, and welcome to the Ingri English Podcast. I'm Maya.",
+        "az": "Salam, Ingri English Podcast-a xoş gəldin. Mən Mayayam.",
+        "start": 0.0,
+        "end": 4.61
+      },
+      {
+        "speaker": "Leo",
+        "en": "And I'm Leo. Today we have a short, interesting story for you — and some useful new words at the end.",
+        "az": "Mən də Leo. Bu gün sənin üçün qısa, maraqlı bir hekayə və sonda bir neçə faydalı yeni söz var.",
+        "start": 4.96,
+        "end": 11.34
+      },
+      {
+        "speaker": "Maya",
+        "en": "Leo, what's your earliest memory?",
+        "az": "Leo, ən erkən xatirən nədir?",
+        "start": 11.69,
+        "end": 14.16
+      },
+      {
+        "speaker": "Leo",
+        "en": "I think I'm about three or four, in the kitchen with my grandmother. I can see the light on the table... but I'm never sure if I really remember it, or if I've just seen a photo.",
+        "az": "Düşünürəm ki, təxminən üç-dörd yaşım var, nənəmlə mətbəxdəyəm. Masadakı işığı görürəm... amma heç vaxt əmin olmuram ki, bunu həqiqətən xatırlayıram, yoxsa sadəcə bir şəkil görmüşəm.",
+        "start": 14.51,
+        "end": 25.54
+      },
+      {
+        "speaker": "Maya",
+        "en": "That's a very common feeling. Most adults cannot remember anything from the first two or three years of life. Psychologists even have a name for this gap: infantile amnesia.",
+        "az": "Bu, çox tanıdıcı bir hissdir. Əksər böyüklər həyatın ilk iki-üç ilindən heç nə xatırlaya bilmir. Psixoloqların bu boşluq üçün hətta adı da var: infantil amneziya.",
+        "start": 25.89,
+        "end": 37.31
+      },
+      {
+        "speaker": "Leo",
+        "en": "Amnesia? That sounds like forgetting after an accident. Do babies simply fail to form memories?",
+        "az": "Amneziya? Bu, qəzadan sonra unutmaq kimi səslənir. Körpələr sadəcə xatirə yarada bilmir?",
+        "start": 37.66,
+        "end": 44.12
+      },
+      {
+        "speaker": "Maya",
+        "en": "Not exactly. Babies clearly learn. They recognise faces, they remember a favourite toy, they know a parent's voice. The brain is recording something. The question is why those records don't last into adulthood.",
+        "az": "Tam belə deyil. Körpələr açıq-aşkar öyrənir. Üzləri tanıyır, sevimli oyuncağı xatırlayır, valideynin səsini bilir. Beyin nəsə qeydə alır. Sual odur ki, bu qeydlər niyə yetkinlik dövrünə qədər davam etmir.",
+        "start": 44.47,
+        "end": 59.66
+      },
+      {
+        "speaker": "Leo",
+        "en": "So the memories are made... and then somehow lost?",
+        "az": "Yəni xatirələr yaranır... sonra isə necəsə itir?",
+        "start": 60.01,
+        "end": 63.99
+      },
+      {
+        "speaker": "Maya",
+        "en": "That's one leading idea. In the early years, the hippocampus — a part of the brain that helps store personal memories — is still developing very quickly. As it grows and reorganises, older traces may be overwritten, like notes on a page that is written on again and again.",
+        "az": "Bu, əsas fikirlərdən biridir. İlk illərdə hippokampus — şəxsi xatirələri saxlamağa kömək edən beyin hissəsi — hələ çox sürətlə inkişaf edir. O, böyüyüb yenidən qurulduqca, köhnə izlər silinə bilər, dəfələrlə üzərinə yazılan səhifədəki qeydlər kimi.",
+        "start": 64.34,
+        "end": 82.53
+      },
+      {
+        "speaker": "Leo",
+        "en": "So the system that saves the files is still under construction.",
+        "az": "Yəni faylları saxlayan sistem hələ tikinti mərhələsindədir.",
+        "start": 82.88,
+        "end": 86.91
+      },
+      {
+        "speaker": "Maya",
+        "en": "Exactly. There's another idea too, about language. Personal memories often come with a story: where you were, who was there, how you felt. Very young children don't yet have the words or the sense of self to build that kind of story. Without a story, the moment is harder to keep.",
+        "az": "Elədir. Dil haqqında da başqa bir fikir var. Şəxsi xatirələr tez-tez bir hekayə ilə gəlir: harada idin, kim vardı, necə hiss edirdin. Çox kiçik uşaqların hələ belə bir hekayə qurmaq üçün sözləri və ya özünüdərki yoxdur. Hekayə olmayanda anı saxlamaq daha çətin olur.",
+        "start": 87.26,
+        "end": 106.43
+      },
+      {
+        "speaker": "Leo",
+        "en": "That would explain why my first clear memory is from the age when I could already talk.",
+        "az": "Bu, ilk aydın xatirəmin artıq danışa bildiyim yaşdan olmasını izah edər.",
+        "start": 106.78,
+        "end": 111.36
+      },
+      {
+        "speaker": "Maya",
+        "en": "Yes. And we should be careful. A photo, a family story, or a video can mix with a real memory, until you can't tell them apart. That doesn't mean the feeling is fake. It just means memory is a reconstruction, not a perfect recording.",
+        "az": "Bəli. Və ehtiyatlı olmalıyıq. Bir şəkil, ailə hekayəsi və ya video əsl xatirə ilə qarışa bilər, ta ki onları ayıra bilməyəsən. Bu, o demək deyil ki, hiss saxtadır. Sadəcə xatirə mükəmməl bir yazı deyil, yenidən qurmadır.",
+        "start": 111.71,
+        "end": 128.3
+      },
+      {
+        "speaker": "Leo",
+        "en": "I find that strangely comforting. The early years still shaped us, even if we can't play them back.",
+        "az": "Bunu qəribə şəkildə təsəlliverici hesab edirəm. Erkən illər yenə də bizi formalayıb, onları geri çala bilməsək belə.",
+        "start": 128.65,
+        "end": 135.06
+      },
+      {
+        "speaker": "Maya",
+        "en": "That's a lovely way to put it. The body and the brain learned, even when the story didn't stay.",
+        "az": "Gözəl ifadə etdin. Hekayə qalmasa belə, bədən və beyin öyrənib.",
+        "start": 135.41,
+        "end": 141.41
+      },
+      {
+        "speaker": "Leo",
+        "en": "Now let's look at today's new words. I'll say the word, and Maya will give a short meaning and an example.",
+        "az": "İndi bu günün yeni sözlərinə baxaq. Mən sözü deyəcəyəm, Maya isə qısa mənasını və nümunəni verəcək.",
+        "start": 142.01,
+        "end": 148.34
+      },
+      {
+        "speaker": "Maya",
+        "en": "The first word is memory. A memory is something you remember from the past. Example: My earliest memory is a day at the beach.",
+        "az": "Birinci söz memory-dir. Memory keçmişdən xatırladığın şeydir. Nümunə: Ən erkən xatirəm çimərlikdə keçən bir gündür.",
+        "start": 148.69,
+        "end": 158.28
+      },
+      {
+        "speaker": "Leo",
+        "en": "Amnesia. Amnesia is the loss of memory, or a large gap in what you can remember. Example: After the fall, he had short-term amnesia.",
+        "az": "Amnesia. Amnesia yaddaşın itməsi, və ya xatırlaya bildiyin şeylərdə böyük bir boşluqdur. Nümunə: Yıxıldıqdan sonra onda qısamüddətli amneziya oldu.",
+        "start": 158.63,
+        "end": 169.25
+      },
+      {
+        "speaker": "Maya",
+        "en": "Recognise. To recognise someone means to know who they are because you have seen them before. Example: I didn't recognise her with short hair.",
+        "az": "Recognise. Birini recognise etmək, əvvəl gördüyün üçün kim olduğunu bilmək deməkdir. Nümunə: Onu qısa saçla tanımadım.",
+        "start": 169.6,
+        "end": 179.45
+      },
+      {
+        "speaker": "Leo",
+        "en": "Develop. To develop means to grow or change over time and become more advanced. Example: The city has developed quickly in the last ten years.",
+        "az": "Develop. To develop zamanla böyümək və ya dəyişib daha inkişaf etmiş olmaq deməkdir. Nümunə: Şəhər son on ildə sürətlə inkişaf edib.",
+        "start": 179.8,
+        "end": 189.86
+      },
+      {
+        "speaker": "Maya",
+        "en": "Trace. A trace is a small sign that something was there. Example: There was no trace of the letter on the desk.",
+        "az": "Trace. Trace bir şeyin orada olduğuna dair kiçik bir izdir. Nümunə: Masada məktubdan heç bir iz yox idi.",
+        "start": 190.21,
+        "end": 198.39
+      },
+      {
+        "speaker": "Leo",
+        "en": "Sense of self. Your sense of self is your understanding of who you are as a person. Example: Travel can change your sense of self.",
+        "az": "Sense of self. Sense of self bir şəxs olaraq kim olduğunu başa düşməyindir. Nümunə: Səyahət özünüdərkini dəyişə bilər.",
+        "start": 198.74,
+        "end": 208.25
+      },
+      {
+        "speaker": "Maya",
+        "en": "Reconstruction. A reconstruction is something built again from remaining pieces. Example: The film is a reconstruction of true events.",
+        "az": "Reconstruction. Reconstruction qalan parçalardan yenidən qurulan şeydir. Nümunə: Film əsl hadisələrin yenidən qurulmasıdır.",
+        "start": 208.6,
+        "end": 218.79
+      },
+      {
+        "speaker": "Leo",
+        "en": "Comforting. If something is comforting, it makes you feel calmer and less worried. Example: Her words were comforting after a long day.",
+        "az": "Comforting. Bir şey comforting-dirsə, səni daha sakit və daha az narahat edir. Nümunə: Uzun bir gündən sonra onun sözləri təsəlli verdi.",
+        "start": 219.14,
+        "end": 228.67
+      },
+      {
+        "speaker": "Maya",
+        "en": "And the last word is gap. A gap is an empty space, or a period with nothing in it. Example: There is a two-year gap in his work history.",
+        "az": "Və son söz gap-dir. Gap boşluq, və ya içində heç nə olmayan bir müddətdir. Nümunə: Onun iş tarixçəsində ikiillik bir boşluq var.",
+        "start": 229.02,
+        "end": 239.49
+      },
+      {
+        "speaker": "Leo",
+        "en": "That's all for today. Listen again if you want, and try to notice these words in real life.",
+        "az": "Bu günlük bu qədər. İstəsən yenidən qulaq as və bu sözləri real həyatda fərqinə varmağa çalış.",
+        "start": 239.99,
+        "end": 245.31
+      },
+      {
+        "speaker": "Maya",
+        "en": "Thanks for listening to the Ingri English Podcast. See you next time!",
+        "az": "Ingri English Podcast-a qulaq asdığın üçün təşəkkürlər. Növbəti dəfəyə qədər!",
+        "start": 245.66,
+        "end": 249.8
+      }
+    ],
+    "glossary": [
+      {
+        "en": "memory",
+        "az": "xatirə, yaddaş",
+        "ipa": "/ˈmeməri/",
+        "example": "My earliest memory is a day at the beach."
+      },
+      {
+        "en": "amnesia",
+        "az": "amneziya, yaddaş itkisi",
+        "ipa": "/æmˈniːziə/",
+        "example": "After the fall, he had short-term amnesia."
+      },
+      {
+        "en": "recognise",
+        "az": "tanımaq",
+        "ipa": "/ˈrekəɡnaɪz/",
+        "example": "I didn't recognise her with short hair."
+      },
+      {
+        "en": "develop",
+        "az": "inkişaf etmək",
+        "ipa": "/dɪˈveləp/",
+        "example": "The city has developed quickly in the last ten years."
+      },
+      {
+        "en": "trace",
+        "az": "iz",
+        "ipa": "/treɪs/",
+        "example": "There was no trace of the letter on the desk."
+      },
+      {
+        "en": "sense of self",
+        "az": "özünüdərk",
+        "ipa": "/sens əv self/",
+        "example": "Travel can change your sense of self."
+      },
+      {
+        "en": "reconstruction",
+        "az": "yenidən qurma",
+        "ipa": "/ˌriːkənˈstrʌkʃən/",
+        "example": "The film is a reconstruction of true events."
+      },
+      {
+        "en": "comforting",
+        "az": "təsəlliverici",
+        "ipa": "/ˈkʌmfətɪŋ/",
+        "example": "Her words were comforting after a long day."
+      },
+      {
+        "en": "gap",
+        "az": "boşluq",
+        "ipa": "/ɡæp/",
+        "example": "There is a two-year gap in his work history."
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "What do psychologists call the gap in early memories?",
+        "promptAz": "Psixoloqlar erkən xatirələrdəki boşluğa nə deyir?",
+        "options": [
+          "Childhood illusion",
+          "Infantile amnesia",
+          "The memory trick",
+          "Short-term focus"
+        ],
+        "answer": 1,
+        "explain": "It is called infantile amnesia.",
+        "explainAz": "Buna infantil amneziya deyilir."
+      },
+      {
+        "prompt": "Do babies fail to form any memories at all?",
+        "promptAz": "Körpələr ümumiyyətlə heç bir xatirə yarada bilmir?",
+        "options": [
+          "Yes, babies cannot learn",
+          "No, they learn and recognise faces, toys and voices",
+          "Yes, until they start school",
+          "No, they remember everything forever"
+        ],
+        "answer": 1,
+        "explain": "Babies clearly learn; the question is why those records don't last into adulthood.",
+        "explainAz": "Körpələr öyrənir; sual odur ki, bu qeydlər niyə yetkinlik dövrünə qədər davam etmir."
+      },
+      {
+        "prompt": "Which part of the brain is still developing quickly in the early years?",
+        "promptAz": "İlk illərdə beynin hansı hissəsi hələ çox sürətlə inkişaf edir?",
+        "options": [
+          "The teeth",
+          "The hippocampus",
+          "The voice",
+          "The skin"
+        ],
+        "answer": 1,
+        "explain": "The hippocampus helps store personal memories and is still developing.",
+        "explainAz": "Hippokampus şəxsi xatirələri saxlamağa kömək edir və hələ inkişaf edir."
+      },
+      {
+        "prompt": "How might language be connected to lasting memories?",
+        "promptAz": "Dil davamlı xatirələrlə necə bağlı ola bilər?",
+        "options": [
+          "Words erase memories",
+          "A story with words and a sense of self makes a moment easier to keep",
+          "Only songs can be remembered",
+          "Language has no connection to memory"
+        ],
+        "answer": 1,
+        "explain": "Without a story, the moment is harder to keep.",
+        "explainAz": "Hekayə olmayanda anı saxlamaq daha çətindir."
+      },
+      {
+        "prompt": "Why should we be careful about very early memories?",
+        "promptAz": "Çox erkən xatirələr barədə niyə ehtiyatlı olmalıyıq?",
+        "options": [
+          "Because memory is always fake",
+          "A photo or family story can mix with a real memory",
+          "Because babies cannot see",
+          "Because the brain never changes"
+        ],
+        "answer": 1,
+        "explain": "Memory is a reconstruction, not a perfect recording.",
+        "explainAz": "Xatirə mükəmməl bir yazı deyil, yenidən qurmadır."
+      }
+    ]
+  },
   {
     "slug": "once-you-learn-a-word",
     "title": "Once You Learn a Word, You See It Everywhere",
